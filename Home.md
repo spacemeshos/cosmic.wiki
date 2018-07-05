@@ -13,3 +13,6 @@ https://facebook.github.io/react-native/blog/2018/05/07/using-typescript-with-re
 https://github.com/Microsoft/TypeScript-React-Native-Starter
 
 https://github.com/vitalybe/ReactNativeUniversal
+
+https://github.com/wmonk/create-react-app-typescript
+
