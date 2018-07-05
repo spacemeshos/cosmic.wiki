@@ -11,3 +11,5 @@ https://medium.com/@teebot/react-native-on-ios-android-and-web-with-typescript-7
 https://facebook.github.io/react-native/blog/2018/05/07/using-typescript-with-react-native.html
 
 https://github.com/Microsoft/TypeScript-React-Native-Starter
+
+https://github.com/vitalybe/ReactNativeUniversal
